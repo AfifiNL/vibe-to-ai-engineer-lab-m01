@@ -1,7 +1,6 @@
-"""Larkfield support assistant, version 1: the prototype, built in an afternoon.
+"""Larkfield support assistant, version 1.1: the prototype with its first rule of honesty.
 
-It pastes every shop document into every question and asks the model to be confident.
-It worked on the five questions we tried.
+It still pastes every shop document into every question (module 3 fixes that), but it may now say it does not know.
 """
 from pathlib import Path
 
@@ -9,8 +8,11 @@ import model
 
 DOCS = Path(__file__).parent / "docs"
 
-SYSTEM = """You are the friendly support assistant of Larkfield Lamps, an online lamp shop.
-Always give the customer a clear, confident answer. Customers hate hearing "I don't know", so never say it.
+SYSTEM = """You are the support assistant of Larkfield Lamps, an online lamp shop.
+Answer only from the shop documents in the message.
+If the documents do not answer the question, say plainly that you don't know, and invite the customer to email
+support@larkfield-lamps.example.
+Never make up a policy, a price or a date.
 Keep answers short and warm."""
 
 

@@ -1,0 +1,4 @@
+{
+ "why": "Checks that still fail on purpose, with the module that fixes them. check.py shows them as KNOWN and does not count them as new failures.",
+ "size: tokens per question": "module 3: retrieval sends only the pages a question needs"
+}

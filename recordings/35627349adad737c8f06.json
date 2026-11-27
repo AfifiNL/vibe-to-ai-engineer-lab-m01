@@ -1,0 +1,8 @@
+{
+ "provider": "claude-cli",
+ "model": "claude-haiku-5-5",
+ "recorded": "2026-11-27 20:18",
+ "seconds": 5.9,
+ "question": "e and with a braided cable. It takes one E27 bulb of up to 40 watts. The cable is 1.8 metres long. Delivered in two boxes; the stand screws into the base. Bright enough for a work desk.\n\n\nCustomer question: The bulb in my lamp stopped working after 14 months. Is that covered by your 2-year warranty?",
+ "reply": "Light bulbs aren't covered by our 2-year warranty. The warranty covers faults in the lamp body, wiring, switch and lamp holder. Bulbs are sold separately, and each bulb has its own guarantee from the bulb maker. You can find it on the bulb's product page.\n\nIf you're unsure whether the fault is in the bulb or the lamp, email support@larkfield-lamps.example with your order number and we'll be glad to help."
+}
