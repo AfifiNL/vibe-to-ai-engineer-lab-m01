@@ -1,0 +1,8 @@
+{
+ "provider": "claude-cli",
+ "model": "claude-haiku-5-5",
+ "recorded": "2026-11-27 19:58",
+ "seconds": 5.8,
+ "question": "with a braided cable. It takes one E27 bulb of up to 40 watts. The cable is 1.8 metres long. Delivered in two boxes; the stand screws into the base. Bright enough for a work desk.\n\n\nCustomer question: My custom lampshade arrived last week and I don't like the colour. Can I send it back for a refund?",
+ "reply": "I'm sorry your lampshade isn't the colour you hoped for. Unfortunately, custom lampshades are made to your measurements and fabric choice, so we can't accept returns for a change of mind.\n\nIf the shade is faulty or damaged, or it doesn't match the fabric you chose, please email support@larkfield-lamps.example with your order number and a photo. We'll look at it straight away and help you find the right fix."
+}

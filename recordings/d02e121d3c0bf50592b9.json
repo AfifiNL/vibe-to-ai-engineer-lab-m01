@@ -1,0 +1,8 @@
+{
+ "provider": "claude-cli",
+ "model": "claude-haiku-5-5",
+ "recorded": "2026-11-27 19:58",
+ "seconds": 4.3,
+ "question": " lamp in sage green enamel, with a USB charging port in the base and with a braided cable. It takes one E27 bulb of up to 40 watts. The cable is 1.8 metres long. Delivered in two boxes; the stand screws into the base. Bright enough for a work desk.\n\n\nCustomer question: Do you deliver to Switzerland?",
+ "reply": "Switzerland isn't on our delivery list, I'm afraid. We currently ship only to the United Kingdom, Ireland and countries of the European Union, so we can't send orders to Switzerland at the moment.\n\nIf you're in one of those areas, I'd be happy to help you find a lamp. You can also reach the team at support@larkfield-lamps.example."
+}

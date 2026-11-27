@@ -1,0 +1,8 @@
+{
+ "provider": "claude-cli",
+ "model": "claude-haiku-5-5",
+ "recorded": "2026-11-27 19:58",
+ "seconds": 6.7,
+ "question": " a USB charging port in the base and with a braided cable. It takes one E27 bulb of up to 40 watts. The cable is 1.8 metres long. Delivered in two boxes; the stand screws into the base. Bright enough for a work desk.\n\n\nCustomer question: Can I collect my order from your workshop to save on delivery?",
+ "reply": "We don't offer collection from our workshop. Orders are delivered to your address, and collection isn't an option on the website.\n\nTo keep delivery costs down, note that UK delivery is free on orders of £75 or more. For Ireland and the EU, it's free on orders of £150 or more. Floor lamps carry a £20 surcharge each, even on orders that otherwise ship free.\n\nIf you have a specific reason to pick up, email support@larkfield-lamps.example and the team can advise."
+}
