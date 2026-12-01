@@ -8,4 +8,5 @@ model to sound confident.
 - `docs/` are the shop's documents, `data/orders.csv` its (invented) orders.
 - `model.py` is the one door to the model; `settings.json` chooses replay (recorded real replies) or a live model.
 
-The git tags mark the states shown in the course: `start-broken`, `first-checks`, `done`.
+The git tags mark the saved steps shown in the course: `start-broken`, `measure`, `first-checks`, `done`, and
+`baseline` (the same code as `done`, plus the `baseline/` folder: the measurement behind the course opening).
