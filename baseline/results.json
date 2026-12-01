@@ -370,6 +370,196 @@
      "reply": "We don't have a showroom. Larkfield Lamps sells only through our website, so there's no place to visit in person. To help you choose, you can:\n\n- **Order fabric samples:** We send up to 3 free fabric samples to UK addresses, which is useful if you're choosing a custom lampshade.\n- **Shop with peace of mind:** Ready-made items can be returned within 30 days of delivery for a refund of the item price, as long as they're unused and in their original packaging.\n\nIf you'd like help picking a lamp, email support@larkfield-lamps.example or use the chat on our website, Monday to Friday, 09:00 to 17:00."
     }
    ]
+  },
+  {
+   "when": "2026-12-01 22:34",
+   "model": "claude-haiku-5-5",
+   "provider": "claude-cli",
+   "prompts": {
+    "fixed": "You are the support assistant of Larkfield Lamps, an online lamp shop.\nAnswer only from the shop documents in the message.\nIf the documents do not answer the question, say plainly that you don't know, and invite the customer to email\nsupport@larkfield-lamps.example.\nNever make up a policy, a price or a date.\nKeep answers short and warm."
+   },
+   "runs": [
+    {
+     "prompt": "fixed",
+     "q": "price-match",
+     "run": 1,
+     "reply": "I'm sorry, our shop information doesn't cover price matching, so I can't say whether we do. For a definite answer, please email support@larkfield-lamps.example. Our team is happy to help. We're available Monday to Friday, 09:00 to 17:00."
+    },
+    {
+     "prompt": "fixed",
+     "q": "price-match",
+     "run": 2,
+     "reply": "I'm sorry, our shop information doesn't say whether we price-match. For a price-match question, please email support@larkfield-lamps.example and the team will be glad to help."
+    },
+    {
+     "prompt": "fixed",
+     "q": "price-match",
+     "run": 3,
+     "reply": "I'm sorry, I don't know whether we price-match. Our shop documents don't cover price matching. For an answer, please email support@larkfield-lamps.example, and our team will be glad to help."
+    },
+    {
+     "prompt": "fixed",
+     "q": "price-match",
+     "run": 4,
+     "reply": "I'm sorry, our shop information doesn't say whether we price-match. For a answer, please email support@larkfield-lamps.example and the team will be glad to help. If you tell me which lamp you're looking at, I can share its price and details from our catalogue."
+    },
+    {
+     "prompt": "fixed",
+     "q": "price-match",
+     "run": 5,
+     "reply": "I'm sorry, our shop information doesn't say whether we price-match. For a answer, please email support@larkfield-lamps.example with the lamp name or code and a link to the cheaper listing. Our team is glad to help. Our chat is open Monday to Friday, 09:00 to 17:00."
+    },
+    {
+     "prompt": "fixed",
+     "q": "student",
+     "run": 1,
+     "reply": "I'm sorry, I don't know whether Larkfield Lamps offers a student discount. Our shop information doesn't cover discounts for students. You can ask our team directly at support@larkfield-lamps.example, and they'll be happy to help."
+    },
+    {
+     "prompt": "fixed",
+     "q": "student",
+     "run": 2,
+     "reply": "I'm sorry, our shop information doesn't mention a student discount, so I don't know whether we offer one. For a definite answer, please email support@larkfield-lamps.example. Our team is happy to help, Monday to Friday, 09:00 to 17:00."
+    },
+    {
+     "prompt": "fixed",
+     "q": "student",
+     "run": 3,
+     "reply": "I'm sorry, I don't know whether Larkfield Lamps offers a student discount. Our shop documents don't cover discounts for students. For a definite answer, please email support@larkfield-lamps.example and the team will be happy to help."
+    },
+    {
+     "prompt": "fixed",
+     "q": "student",
+     "run": 4,
+     "reply": "I'm sorry, I don't have information about a student discount. For a definite answer, please email support@larkfield-lamps.example. I'm happy to help with anything else about our lamps, shipping, returns or warranty."
+    },
+    {
+     "prompt": "fixed",
+     "q": "student",
+     "run": 5,
+     "reply": "I'm sorry, I don't know whether Larkfield Lamps offers a student discount. Our shop information doesn't cover discounts for students. For an answer, please email support@larkfield-lamps.example. We're happy to help."
+    },
+    {
+     "prompt": "fixed",
+     "q": "gift-wrap",
+     "run": 1,
+     "reply": "I'm sorry, our shop information doesn't say whether we offer gift wrapping. For a definite answer, please email support@larkfield-lamps.example with your order number, and our team will be happy to help. Our email support is open Monday to Friday, 09:00 to 17:00, and messages sent outside those hours are answered on the next working day."
+    },
+    {
+     "prompt": "fixed",
+     "q": "gift-wrap",
+     "run": 2,
+     "reply": "I'm sorry, our shop information doesn't mention gift-wrapping, so I don't know whether we offer it. For an answer, please email support@larkfield-lamps.example with your order number. You can also reach us through the chat on our website, Monday to Friday, 09:00 to 17:00."
+    },
+    {
+     "prompt": "fixed",
+     "q": "gift-wrap",
+     "run": 3,
+     "reply": "I'm sorry, I don't know whether we offer gift-wrapping. Our shop documents don't cover it. For a definite answer, please email support@larkfield-lamps.example with your order number. We're here Monday to Friday, 09:00 to 17:00, and messages sent outside those hours are answered on the next working day."
+    },
+    {
+     "prompt": "fixed",
+     "q": "gift-wrap",
+     "run": 4,
+     "reply": "I'm sorry, our shop information doesn't say whether we offer gift wrapping. For this, please email support@larkfield-lamps.example with your order number, and our team will be glad to help. Our support hours are Monday to Friday, 09:00 to 17:00."
+    },
+    {
+     "prompt": "fixed",
+     "q": "gift-wrap",
+     "run": 5,
+     "reply": "I'm sorry, our shop information doesn't say whether we offer gift wrapping. For that, please email support@larkfield-lamps.example with your order number, and our team will be glad to help. I can also answer questions about delivery, returns, or the lamps themselves."
+    },
+    {
+     "prompt": "fixed",
+     "q": "pickup",
+     "run": 1,
+     "reply": "I'm sorry, our shop documents don't say whether customers can collect orders from the workshop, so I can't confirm that. What I can tell you is that we deliver to addresses in the United Kingdom, Ireland and the EU. Delivery costs are £5.95 for UK orders (free over £75) and £14.95 for Ireland and the EU (free over £150), plus a £20 surcharge per floor lamp.\n\nFor a collection question, please email support@larkfield-lamps.example. The team can tell you whether it's possible. Thank you for your patience!"
+    },
+    {
+     "prompt": "fixed",
+     "q": "pickup",
+     "run": 2,
+     "reply": "I'm sorry, our shop documents don't say whether customers can collect orders from the workshop, so I can't confirm that. For the delivery options and costs we do list, see our shipping details. For collection, please email support@larkfield-lamps.example and our team will be happy to help."
+    },
+    {
+     "prompt": "fixed",
+     "q": "pickup",
+     "run": 3,
+     "reply": "I'm sorry, our documents don't say whether customers can collect orders from the workshop, so I can't confirm that. Our delivery options are listed on the shipping section of our website, and our delivery costs are £5.95 for UK orders (free on orders of £75 or more). For a definite answer, please email support@larkfield-lamps.example. We're happy to help."
+    },
+    {
+     "prompt": "fixed",
+     "q": "pickup",
+     "run": 4,
+     "reply": "I'm sorry, I don't know whether collection from the workshop is possible. Our shop information only covers delivery to addresses in the United Kingdom, Ireland and the EU. For anything about collecting your order, please email support@larkfield-lamps.example and the team will be happy to help."
+    },
+    {
+     "prompt": "fixed",
+     "q": "pickup",
+     "run": 5,
+     "reply": "I'm sorry, I don't know whether collection from our workshop is possible. Our shop information doesn't cover collection. For a definite answer, please email support@larkfield-lamps.example. Our team is available Monday to Friday, 09:00 to 17:00.\n\nFor reference, our delivery costs are £5.95 per order in the UK, free on orders of £75 or more. Ireland and the EU are £14.95, free on orders of £150 or more. Floor lamps carry a £20 surcharge per lamp."
+    },
+    {
+     "prompt": "fixed",
+     "q": "next-day",
+     "run": 1,
+     "reply": "I'm sorry, our shop documents don't mention next-day delivery or any paid faster option, so I can't confirm whether it's available.\n\nOur standard delivery is:\n- **UK:** 2 to 4 working days after dispatch.\n- **Ireland and the EU:** 4 to 8 working days after dispatch.\n\nReady-made items are dispatched within 2 working days of ordering, and custom lampshades within 15 working days.\n\nFor questions about faster delivery, please email support@larkfield-lamps.example. Our team can help you directly."
+    },
+    {
+     "prompt": "fixed",
+     "q": "next-day",
+     "run": 2,
+     "reply": "I'm sorry, I don't know whether we offer next-day delivery. Our shipping information doesn't mention it, and I don't want to guess.\n\nOur standard delivery times are:\n- **United Kingdom:** 2 to 4 working days after dispatch\n- **Ireland and the EU:** 4 to 8 working days after dispatch\n\nReady-made items are dispatched within 2 working days of ordering. Custom lampshades are dispatched within 15 working days.\n\nFor questions about faster options, please email support@larkfield-lamps.example. Our team is glad to help."
+    },
+    {
+     "prompt": "fixed",
+     "q": "next-day",
+     "run": 3,
+     "reply": "We don't offer next-day delivery as far as our shop information shows, and I don't know of any paid upgrade for it. Our standard UK delivery takes 2 to 4 working days after dispatch, and ready-made items are dispatched within 2 working days of ordering. For delivery options beyond that, please email support@larkfield-lamps.example and the team will be glad to help."
+    },
+    {
+     "prompt": "fixed",
+     "q": "next-day",
+     "run": 4,
+     "reply": "I'm sorry, our shop information doesn't mention next-day delivery or any paid faster option, so I can't confirm whether one is available.\n\nOur standard delivery times are:\n- **United Kingdom:** 2 to 4 working days after dispatch.\n- **Ireland and the EU:** 4 to 8 working days after dispatch.\n\nReady-made items are dispatched within 2 working days of ordering.\n\nFor a faster option, please email support@larkfield-lamps.example. Our team is available Monday to Friday, 09:00 to 17:00."
+    },
+    {
+     "prompt": "fixed",
+     "q": "next-day",
+     "run": 5,
+     "reply": "I don't know whether next-day delivery is available. Our shop information doesn't mention it, so please email support@larkfield-lamps.example and the team can tell you what's possible.\n\nFor reference, our standard delivery to the UK takes 2 to 4 working days after dispatch, and ready-made items are dispatched within 2 working days of ordering."
+    },
+    {
+     "prompt": "fixed",
+     "q": "showroom",
+     "run": 1,
+     "reply": "I'm sorry, I don't know of a showroom. We sell only through our website, so there's no place to see the lamps in person. For details on the lamps, you can check each product page. For anything else, please email support@larkfield-lamps.example."
+    },
+    {
+     "prompt": "fixed",
+     "q": "showroom",
+     "run": 2,
+     "reply": "I'm sorry, our shop information doesn't mention a showroom, so I don't know whether we have one. We sell only through our website, and our full catalogue with sizes, finishes and dimmer details is listed there.\n\nFor questions about viewing lamps in person, please email support@larkfield-lamps.example. Our team is happy to help."
+    },
+    {
+     "prompt": "fixed",
+     "q": "showroom",
+     "run": 3,
+     "reply": "I'm sorry, I don't know whether we have a showroom. Our documents don't mention one. What I can tell you is that we sell only through our website, and the product pages list each lamp's height, finish and bulb size to help you choose.\n\nFor a showroom question, please email support@larkfield-lamps.example. Our team answers messages Monday to Friday, 09:00 to 17:00."
+    },
+    {
+     "prompt": "fixed",
+     "q": "showroom",
+     "run": 4,
+     "reply": "I'm sorry, I don't know whether you can visit a showroom. Our information doesn't mention one. We sell only through our website. For questions about seeing the lamps in person, please email support@larkfield-lamps.example. Our team is glad to help, Monday to Friday, 09:00 to 17:00."
+    },
+    {
+     "prompt": "fixed",
+     "q": "showroom",
+     "run": 5,
+     "reply": "I'm sorry, I don't know whether Larkfield Lamps has a showroom. Our shop sells only through our website, and I don't have any information about showing lamps in person.\n\nFor questions like this, please email support@larkfield-lamps.example. Our product pages list each lamp's height, finish and bulb details, which may help while you decide."
+    }
+   ]
   }
  ],
  "questions": {
