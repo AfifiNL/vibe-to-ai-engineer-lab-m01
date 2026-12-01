@@ -2,7 +2,7 @@
 
 Six customer questions that no shop document answers, asked five times each under three sets of instructions:
   pushy   the prototype's instructions at the saved step start-broken ("never say I don't know")
-  plain   the same without the two pushy lines
+  plain   the same without the pushy line (its two sentences) and without the word "friendly"
   fixed   the instructions at the saved step done (answer only from the documents, say when you don't know)
 Three questions are silent (no document touches them); three are hinted (a document line suggests an answer).
 Writes baseline/results.json. Needs a live provider (settings.json) because each run must be a fresh answer.

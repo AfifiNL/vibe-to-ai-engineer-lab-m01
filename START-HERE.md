@@ -3,6 +3,9 @@
 You will not learn to program on this page. You will learn to find your way around this lab, and to ask good
 questions. It takes about five minutes.
 
+0. **Get the folder.** The link is under the course video: download the folder, or clone it if you know how. The
+   lab needs Python 3 and git on your computer. Not sure? Once the folder is open in the Code tab, ask Claude:
+   "Are Python 3 and git installed here? If not, tell me how to install them."
 1. **Open the lab.** In the Claude desktop app, open the Code tab and choose this folder. Now Claude can read the
    files here and run them. (When this lab was made, the Code tab needed a paid Claude plan. Check the current plans.)
 2. **Files.** A folder holds files. The ones in `docs/` are the shop's documents, in plain text: open one and read
