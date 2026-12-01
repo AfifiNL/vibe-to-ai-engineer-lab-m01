@@ -12,3 +12,4 @@ The git tags mark the saved steps shown in the course: `start-broken`, `measure`
 `baseline` (the same code as `done`, plus the `baseline/` folder: the measurement behind the course opening).
 
 Tasks for viewers, and a prompt that makes Claude examine you on module 1, are in `YOUR-TURN.md`.
+Never opened a folder of code? `START-HERE.md` is for you.

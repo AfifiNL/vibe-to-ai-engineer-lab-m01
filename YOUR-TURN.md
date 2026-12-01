@@ -2,6 +2,8 @@
 
 Everything here runs on recorded answers: no key, no bill. Open this folder in the Claude app's Code tab and type the
 prompts as written. "Saved steps" are git tags; ask Claude to go to one ("Check out the tag first-checks").
+This page lives in the latest version of the lab: after a visit to a saved step, ask "Check out main" to see it again.
+New to code folders? Read `START-HERE.md` first.
 
 ## The module task
 
