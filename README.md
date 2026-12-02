@@ -1,5 +1,10 @@
 # Larkfield support assistant — lab for module 1
 
+> **Get this lab with its saved steps: clone it, do not download a ZIP.** A ZIP has no saved steps, and the lessons
+> use them. `git clone https://github.com/AfifiNL/vibe-to-ai-engineer-lab-m01` (branch `main`), or in the Code tab of the Claude desktop app ask Claude: "Clone
+> https://github.com/AfifiNL/vibe-to-ai-engineer-lab-m01 into my Documents folder, then open it." You need Python 3 and git. All six labs, and where to start:
+> https://github.com/AfifiNL/vibe-to-ai-engineer-labs
+
 An invented online lamp shop, Larkfield Lamps, wants an assistant that answers customer messages. This folder is that
 assistant as most first versions are built: every shop document pasted into every question, and a prompt that asks the
 model to sound confident.
@@ -23,3 +28,4 @@ model's own count (the receipt) beside this lab's estimate from the length of th
 them again (needs `pip install anthropic` and your own key in the environment variable `ANTHROPIC_API_KEY`; never put a
 key in this folder).
 
+Licence: MIT (`LICENSE`). Larkfield Lamps, its staff, customers and orders are invented.
