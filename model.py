@@ -3,8 +3,8 @@
 Which model answers is set in settings.json:
   "replay"      answers from recordings/: real replies recorded earlier, so the same question gives the same answer
                 every time (this is what the checks use; a live model can answer differently on every run)
-  "anthropic"   the Anthropic API through the official Python package (needs ANTHROPIC_API_KEY in a .env file
-                that never appears on screen)
+  "anthropic"   the Anthropic API through the official Python package (needs the environment variable
+                ANTHROPIC_API_KEY; never put the key in this folder)
   "claude-cli"  the Claude command line tool signed in on this computer (how the course recorded its replies)
 Set "record": true to save every live reply into recordings/ for later replay.
 """
@@ -45,7 +45,8 @@ def ask(system, messages, provider=None):
         import anthropic                                            # pip install anthropic
         client = anthropic.Anthropic()                              # reads ANTHROPIC_API_KEY
         r = client.messages.create(model=model, max_tokens=SETTINGS["max_tokens"], system=system, messages=messages)
-        reply = r.content[0].text
+        reply = "".join(b.text for b in r.content if b.type == "text")   # a reply can begin with a thinking block
+                                                                        # (receipt/: the first block was thinking)
     elif provider == "claude-cli":
         prompt = "\n\n".join(m["content"] for m in messages if m["role"] == "user")
         with tempfile.TemporaryDirectory() as empty:                # an empty folder: no project files reach the model

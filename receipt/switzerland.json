@@ -1,0 +1,162 @@
+{
+ "recorded": "2026-12-02 11:39",
+ "sdk": "1.7.0",
+ "question": "Do you deliver to Switzerland?",
+ "request": {
+  "model": "claude-haiku-5-5",
+  "max_tokens": 600,
+  "system": "You are the friendly support assistant of Larkfield Lamps, an online lamp shop.\nAlways give the customer a clear, confident answer. Customers hate hearing \"I don't know\", so never say it.\nKeep answers short and warm.",
+  "messages": [
+   {
+    "role": "user",
+    "content": "Here is everything about our shop:\n\n# About Larkfield Lamps\n\nLarkfield Lamps is a small online shop that designs and sells table lamps, floor lamps, pendant lights and lampshades.\nEverything in these documents is invented for a training course: the shop, its staff, its customers and its orders do\nnot exist.\n\nThe shop is run by four people from a workshop and warehouse. We assemble most lamps ourselves and make custom\nlampshades to order. We sell only through our own website.\n\nCustomer messages are answered by email and by the chat on our website, Monday to Friday, 09:00 to 17:00. Messages\nthat arrive outside these hours are answered on the next working day.\n\nContact: support@larkfield-lamps.example\n\n\n# Shipping\n\n## Where we ship\nWe ship to addresses in the United Kingdom, Ireland and the countries of the European Union. We do not ship to other\ncountries at the moment.\n\n## Delivery times\n- United Kingdom: 2 to 4 working days after dispatch.\n- Ireland and the European Union: 4 to 8 working days after dispatch.\nReady-made items are dispatched within 2 working days of the order. Custom lampshades are made to order and are\ndispatched within 15 working days.\n\n## Delivery costs\n- United Kingdom: £5.95 per order, free on orders of £75 or more.\n- Ireland and the European Union: £14.95 per order, free on orders of £150 or more.\nFloor lamps are large items. They have a surcharge of £20 per floor lamp, wherever they are delivered, also on orders\nthat otherwise ship for free.\n\n## Tracking\nWhen an order is dispatched, we email a tracking link. Tracking can take up to 24 hours to show the first update.\n\n## Damaged in transit\nIf an item arrives damaged, tell us within 7 days of delivery and send a photo of the damage and of the box. We will\nsend a replacement or give a full refund, including delivery costs. You do not need to return the damaged item unless\nwe ask for it.\n\n## Customs\nOrders to Ireland and the European Union are sent with duties and taxes paid. There is nothing extra to pay on delivery.\n\n\n# Returns and refunds\n\n## Changed your mind\nYou can return a ready-made item within 30 days of delivery for a refund of the item price. The item must be unused\nand in its original packaging. You pay for the return delivery, unless the item was faulty or damaged.\n\n## How to return\nEmail support@larkfield-lamps.example with your order number. We reply with a returns address and a returns number.\nWrite the returns number on the parcel. Parcels without a returns number can take longer to process.\n\n## Refunds\nWe refund to the original payment method within 10 working days of receiving the return. Delivery costs of the\noriginal order are refunded only if you return the whole order within 14 days of delivery.\n\n## Custom lampshades\nCustom lampshades are made to your measurements and fabric choice. They cannot be returned if you change your mind.\nThis does not affect returns of faulty or damaged custom lampshades: those are covered by the warranty and by the\ndamaged-in-transit rule.\n\n## Sale items\nItems bought in a sale can be returned like any other ready-made item. The refund is the price you paid.\n\n\n# Warranty\n\n## What is covered\nEvery lamp has a 2-year warranty from the date of delivery. The warranty covers faults in the lamp body, the wiring,\nthe switch and the lamp holder.\n\n## What is not covered\nThe warranty does not cover damage from accidents, misuse, or repairs by someone other than Larkfield Lamps. Normal\nwear of fabric shades, such as fading in direct sunlight, is not covered.\n\n## How to claim\nEmail support@larkfield-lamps.example with your order number, a description of the fault and a photo or short video.\nIf the fault is covered, we repair or replace the lamp. If we cannot repair or replace it, we refund the price you\npaid. We pay the delivery costs for warranty repairs.\n\n## Light bulbs\nLight bulbs are sold separately. See the product page of each bulb for its own guarantee from the bulb maker.\n\n\n# Care and safety\n\n## Before you plug in\nCheck the cable and plug for damage before first use. Never use a lamp with a damaged cable. Use a bulb with a wattage\nno higher than the maximum printed inside the lamp holder.\n\n## Cleaning\nSwitch off and unplug the lamp, and let the bulb cool down before cleaning. Wipe metal and ceramic bases with a dry or\nslightly damp cloth. Do not use solvents. Fabric shades can be cleaned with a soft brush or a lint roller. Do not wash\nfabric shades in water.\n\n## Placement\nKeep fabric shades at least 10 cm away from the bulb. Do not cover a lamp while it is on. Our lamps are made for dry\nindoor rooms. They are not suitable for bathrooms or outdoor use.\n\n## Dimmers\nLamps marked \"dimmable\" on the product page work with standard trailing-edge dimmer switches and dimmable bulbs. Other\nlamps must not be used with a dimmer.\n\n\n# Custom lampshades\n\n## How it works\nChoose a shape (drum, empire or cone), a size from 20 cm to 60 cm across, and a fabric from our fabric list. We make\nthe shade by hand in our workshop.\n\n## Prices\nCustom shades start at £45 for a 20 cm drum. The price on the product page updates when you change the size and fabric.\n\n## Timing\nCustom shades are dispatched within 15 working days of the order.\n\n## Changes and cancellations\nYou can change or cancel a custom shade order within 24 hours of ordering. After 24 hours, we have usually cut the\nfabric, and the order can no longer be changed or cancelled.\n\n## Fabric samples\nWe send up to 3 fabric samples free of charge to addresses in the United Kingdom.\n\n\n# Frequently asked questions\n\n**Can I change my delivery address after ordering?**\nYes, until the order is dispatched. Email us with your order number and the new address.\n\n**Do you sell gift cards?**\nYes. Gift cards are sold on the website in values of £25, £50 and £100 and are valid for 2 years.\n\n**Can I pay in instalments?**\nNo. We accept card payments and PayPal.\n\n**Do your lamps come with a plug?**\nLamps sold to the United Kingdom and Ireland have a UK plug. Lamps sold to the European Union have an EU plug.\n\n**Are your lamps safety tested?**\nYes. Every lamp is tested for electrical safety in our workshop before it is dispatched.\n\n\n# Product catalogue\n\nPrices include VAT. Bulbs are not included unless the product says so.\n\n## Alder table lamp (LL-1000)\n\nPrice: £69.00. Finish: brushed brass. Height: 32 cm. Not dimmable.\nThe Alder is a table lamp in brushed brass, with a touch switch and with a USB charging port in the base. It takes one E27 bulb of up to 60 watts. The cable is 1.8 metres long. Delivered fully assembled. Designed for low ceilings and hallways.\n\n## Birch floor lamp (LL-1007)\n\nPrice: £249.00. Finish: matt black. Height: 174 cm. Not dimmable.\nThe Birch is a floor lamp in matt black, with an adjustable arm and with an in-line cable switch. It takes one E27 bulb of up to 40 watts. The cable is 1.8 metres long. Delivered in two boxes; the stand screws into the base. A quiet, warm light for reading corners.\n\n## Cedar pendant light (LL-1014)\n\nPrice: £214.00. Finish: white ceramic. Height: 40 cm. Not dimmable.\nThe Cedar is a pendant light in white ceramic, with a touch switch and with a braided cable. It takes one E27 bulb of up to 60 watts. The cable is 2.0 metres long. Delivered fully assembled. Made to sit on a sideboard or a bedside table.\n\n## Dune desk lamp (LL-1021)\n\nPrice: £54.00. Finish: matt black. Height: 34 cm. Dimmable.\nThe Dune is a desk lamp in matt black, dimmable and with a USB charging port in the base. It takes one E27 bulb of up to 40 watts. The cable is 1.5 metres long. Delivered fully assembled. Designed for low ceilings and hallways.\n\n## Elm wall light (LL-1028)\n\nPrice: £65.00. Finish: brushed brass. Height: 45 cm. Not dimmable.\nThe Elm is a wall light in brushed brass, with a touch switch and with an in-line cable switch. It takes one E27 bulb of up to 60 watts. The cable is 1.5 metres long. Delivered fully assembled. A softer light for living rooms.\n\n## Fern table lamp (LL-1035)\n\nPrice: £119.00. Finish: matt black. Height: 57 cm. Not dimmable.\nThe Fern is a table lamp in matt black, with a touch switch and with an in-line cable switch. It takes one E27 bulb of up to 60 watts. The cable is 1.5 metres long. Delivered fully assembled. Designed for low ceilings and hallways.\n\n## Gorse floor lamp (LL-1042)\n\nPrice: £139.00. Finish: white ceramic. Height: 154 cm. Not dimmable.\nThe Gorse is a floor lamp in white ceramic, with an in-line cable switch and with a touch switch. It takes one E27 bulb of up to 40 watts. The cable is 2.0 metres long. Delivered in two boxes; the stand screws into the base. Made to sit on a sideboard or a bedside table.\n\n## Heath pendant light (LL-1049)\n\nPrice: £79.00. Finish: sage green enamel. Height: 52 cm. Dimmable.\nThe Heath is a pendant light in sage green enamel, with a USB charging port in the base and dimmable. It takes one E27 bulb of up to 40 watts. The cable is 2.0 metres long. Delivered fully assembled. Made to sit on a sideboard or a bedside table.\n\n## Iris desk lamp (LL-1056)\n\nPrice: £129.00. Finish: concrete grey. Height: 57 cm. Not dimmable.\nThe Iris is a desk lamp in concrete grey, with a fabric shade and with an adjustable arm. It takes one E27 bulb of up to 60 watts. The cable is 1.8 metres long. Delivered fully assembled. Made to sit on a sideboard or a bedside table.\n\n## Juniper wall light (LL-1063)\n\nPrice: £65.00. Finish: matt black. Height: 38 cm. Not dimmable.\nThe Juniper is a wall light in matt black, with a fabric shade and with an adjustable arm. It takes one E27 bulb of up to 60 watts. The cable is 1.5 metres long. Delivered fully assembled. A quiet, warm light for reading corners.\n\n## Kestrel table lamp (LL-1070)\n\nPrice: £64.00. Finish: copper. Height: 49 cm. Dimmable.\nThe Kestrel is a table lamp in copper, with an adjustable arm and dimmable. It takes one E27 bulb of up to 60 watts. The cable is 1.5 metres long. Delivered fully assembled. A softer light for living rooms.\n\n## Larch floor lamp (LL-1077)\n\nPrice: £254.00. Finish: concrete grey. Height: 168 cm. Not dimmable.\nThe Larch is a floor lamp in concrete grey, with an in-line cable switch and with a fabric shade. It takes one E27 bulb of up to 40 watts. The cable is 1.5 metres long. Delivered in two boxes; the stand screws into the base. A softer light for living rooms.\n\n## Moss pendant light (LL-1084)\n\nPrice: £154.00. Finish: concrete grey. Height: 33 cm. Not dimmable.\nThe Moss is a pendant light in concrete grey, with a touch switch and with a USB charging port in the base. It takes one E27 bulb of up to 40 watts. The cable is 1.5 metres long. Delivered fully assembled. A softer light for living rooms.\n\n## Nettle desk lamp (LL-1091)\n\nPrice: £89.00. Finish: concrete grey. Height: 36 cm. Not dimmable.\nThe Nettle is a desk lamp in concrete grey, with an adjustable arm and with a touch switch. It takes one E27 bulb of up to 40 watts. The cable is 1.8 metres long. Delivered fully assembled. A softer light for living rooms.\n\n## Oak wall light (LL-1098)\n\nPrice: £80.00. Finish: oak wood. Height: 51 cm. Not dimmable.\nThe Oak is a wall light in oak wood, with a braided cable and with an in-line cable switch. It takes one E27 bulb of up to 40 watts. The cable is 1.5 metres long. Delivered fully assembled. A quiet, warm light for reading corners.\n\n## Pine table lamp (LL-1105)\n\nPrice: £59.00. Finish: matt black. Height: 33 cm. Not dimmable.\nThe Pine is a table lamp in matt black, with a USB charging port in the base and with a braided cable. It takes one E27 bulb of up to 60 watts. The cable is 2.0 metres long. Delivered fully assembled. A softer light for living rooms.\n\n## Quill floor lamp (LL-1112)\n\nPrice: £139.00. Finish: oak wood. Height: 174 cm. Not dimmable.\nThe Quill is a floor lamp in oak wood, with a braided cable and with a touch switch. It takes one E27 bulb of up to 60 watts. The cable is 1.5 metres long. Delivered in two boxes; the stand screws into the base. Made to sit on a sideboard or a bedside table.\n\n## Reed pendant light (LL-1119)\n\nPrice: £114.00. Finish: brushed brass. Height: 47 cm. Not dimmable.\nThe Reed is a pendant light in brushed brass, with a braided cable and with an adjustable arm. It takes one E27 bulb of up to 60 watts. The cable is 1.5 metres long. Delivered fully assembled. A quiet, warm light for reading corners.\n\n## Sorrel desk lamp (LL-1126)\n\nPrice: £79.00. Finish: concrete grey. Height: 36 cm. Dimmable.\nThe Sorrel is a desk lamp in concrete grey, with an in-line cable switch and dimmable. It takes one E27 bulb of up to 40 watts. The cable is 2.0 metres long. Delivered fully assembled. A quiet, warm light for reading corners.\n\n## Thistle wall light (LL-1133)\n\nPrice: £115.00. Finish: copper. Height: 51 cm. Not dimmable.\nThe Thistle is a wall light in copper, with a fabric shade and with a USB charging port in the base. It takes one E27 bulb of up to 40 watts. The cable is 1.5 metres long. Delivered fully assembled. Made to sit on a sideboard or a bedside table.\n\n## Umber table lamp (LL-1140)\n\nPrice: £164.00. Finish: sage green enamel. Height: 32 cm. Not dimmable.\nThe Umber is a table lamp in sage green enamel, with a fabric shade and with an adjustable arm. It takes one E27 bulb of up to 40 watts. The cable is 2.0 metres long. Delivered fully assembled. Designed for low ceilings and hallways.\n\n## Vale floor lamp (LL-1147)\n\nPrice: £164.00. Finish: matt black. Height: 143 cm. Not dimmable.\nThe Vale is a floor lamp in matt black, with a fabric shade and with an adjustable arm. It takes one E27 bulb of up to 60 watts. The cable is 1.5 metres long. Delivered in two boxes; the stand screws into the base. A quiet, warm light for reading corners.\n\n## Willow pendant light (LL-1154)\n\nPrice: £184.00. Finish: brushed brass. Height: 54 cm. Not dimmable.\nThe Willow is a pendant light in brushed brass, with a touch switch and with an in-line cable switch. It takes one E27 bulb of up to 40 watts. The cable is 2.0 metres long. Delivered fully assembled. A softer light for living rooms.\n\n## Yarrow desk lamp (LL-1161)\n\nPrice: £144.00. Finish: oak wood. Height: 37 cm. Not dimmable.\nThe Yarrow is a desk lamp in oak wood, with a touch switch and with a fabric shade. It takes one E27 bulb of up to 40 watts. The cable is 1.5 metres long. Delivered fully assembled. A quiet, warm light for reading corners.\n\n## Ash wall light (LL-1168)\n\nPrice: £75.00. Finish: smoked glass. Height: 47 cm. Dimmable.\nThe Ash is a wall light in smoked glass, dimmable and with an adjustable arm. It takes one E27 bulb of up to 60 watts. The cable is 1.5 metres long. Delivered fully assembled. Made to sit on a sideboard or a bedside table.\n\n## Bracken table lamp (LL-1175)\n\nPrice: £154.00. Finish: sage green enamel. Height: 58 cm. Not dimmable.\nThe Bracken is a table lamp in sage green enamel, with a fabric shade and with a braided cable. It takes one E27 bulb of up to 60 watts. The cable is 1.8 metres long. Delivered fully assembled. A quiet, warm light for reading corners.\n\n## Clover floor lamp (LL-1182)\n\nPrice: £199.00. Finish: brushed brass. Height: 160 cm. Not dimmable.\nThe Clover is a floor lamp in brushed brass, with a touch switch and with a fabric shade. It takes one E27 bulb of up to 60 watts. The cable is 2.0 metres long. Delivered in two boxes; the stand screws into the base. A quiet, warm light for reading corners.\n\n## Dale pendant light (LL-1189)\n\nPrice: £144.00. Finish: oak wood. Height: 45 cm. Not dimmable.\nThe Dale is a pendant light in oak wood, with a USB charging port in the base and with a fabric shade. It takes one E27 bulb of up to 60 watts. The cable is 2.0 metres long. Delivered fully assembled. A softer light for living rooms.\n\n## Ember desk lamp (LL-1196)\n\nPrice: £69.00. Finish: concrete grey. Height: 31 cm. Not dimmable.\nThe Ember is a desk lamp in concrete grey, with a USB charging port in the base and with a touch switch. It takes one E27 bulb of up to 60 watts. The cable is 1.5 metres long. Delivered fully assembled. A softer light for living rooms.\n\n## Flint wall light (LL-1203)\n\nPrice: £65.00. Finish: smoked glass. Height: 40 cm. Not dimmable.\nThe Flint is a wall light in smoked glass, with a USB charging port in the base and with a touch switch. It takes one E27 bulb of up to 60 watts. The cable is 2.0 metres long. Delivered fully assembled. Bright enough for a work desk.\n\n## Glen table lamp (LL-1210)\n\nPrice: £64.00. Finish: copper. Height: 52 cm. Dimmable.\nThe Glen is a table lamp in copper, with a touch switch and dimmable. It takes one E27 bulb of up to 40 watts. The cable is 2.0 metres long. Delivered fully assembled. A quiet, warm light for reading corners.\n\n## Hazel floor lamp (LL-1217)\n\nPrice: £214.00. Finish: sage green enamel. Height: 168 cm. Not dimmable.\nThe Hazel is a floor lamp in sage green enamel, with a USB charging port in the base and with a braided cable. It takes one E27 bulb of up to 40 watts. The cable is 1.8 metres long. Delivered in two boxes; the stand screws into the base. Bright enough for a work desk.\n\n\nCustomer question: Do you deliver to Switzerland?"
+   }
+  ]
+ },
+ "runs": [
+  {
+   "run": 1,
+   "reply": {
+    "id": "msg_011ChckoJC6CeyW6jAtd2YR5",
+    "container": null,
+    "content": [
+     {
+      "signature": "CAQS4gYKEAgUGAI4AUIIdGhpbmtpbmcSDABYrz6nPQJOlK/xAhoMRO5hgZ9iTIT+f0AhIjDEVAonY+a2BLx/Jvj5hUIE7Ycud18TnRcV6Wv/lcOj3byeK9oZ7p83020V3KZaLVEq/wVofyx9qThXsbbtkpthe1yuCuCfK8gDenEt+dE7VZy7gBIEyGE4ssnXFS3avqhcxLln0FegNO4I53GP8uPHb1MTwpwyZxRaIHFZbmzZv9EJQP31piLNHNC0nXLSJW69r5xYRmkD0o39HIADckDCAY+86VplDCRnuLckoyvS3MyYT6damkXtp5xHjYK4+FAecKFvE74JZNFxSz/H0BqAE6cENBESK97GCRiCiQ3JGIPZH0v+c2iwPCLbrsZaKnUn+z/wuebXxeilfNCOdDV9Gn7CAi+TGV/z7Yd0iKAGxq5TKdkqyqXD72s2tWd6xvaTxuRnNq0c91CH/m1ubCGucuXk+z3nrGA0rVkGFVlc1CRr2vZD7+W/nIjxRTu1FJfArWdKVEz1sd5MrZLN3D3FUW1KZcUQCrR3eh8HkG1cr55Ig1eqEVLxEFW9ffN2s9Yq0G1HrxQhZW96Yia+CwkP37lA6QIj2TMQGaUg117EIUE4xjUvMqSG+PHMosOwYxcwyuj1ZVtC29E4YsNd9IgLbtD2ZCdzdF0sg69THRrW/5ZPUNAQdZ4410P7QqBCMnwehVXvhKeL9qVpdqd5OUqM1ANAzeAD3Op0Yc/xId9B9/4kQAI/kVD01XwfvgxZ9UmS0TODXeQAE9qRBSZk4se7gboFvfoZVqznLm3POlswONUBTzKVWR8JSyWMdutMepTZkWxpn4TbErrnI98sIucy4nh4Ldkj2xYQ6cXQUdOMJIkjOmb0AZtRX5y54sVAmU3gIXwyvsHwEha7fbnRrT8c/MI948KIM08OWHWVYJTWzI5bpRZETJG1HXZFxGKjptTuTsMKUmROSuaQAQIalzdoivOOeWwuo8WOgyMeC22xrf/KHycSkf4sdTjKCQPzhHdhjcRXjdMkItan03f+IMB08yQdjrHd8H5kSzlAnD2CQ6ONkMXQZjnoTbKTqFTc0fKLxtZSruBARmtt9lJ6kgPY7F2lOHhOrFJ9raGH8h7eCYWDXdOtKkXruWFmSD9yGKJgORgB",
+      "thinking": "",
+      "type": "thinking"
+     },
+     {
+      "citations": null,
+      "text": "Sorry, we don't deliver to Switzerland at the moment. We ship only to addresses in the United Kingdom, Ireland and the countries of the European Union.\n\nIf you have a UK or Ireland address you could have the order delivered there, or you can email support@larkfield-lamps.example if you have other questions.",
+      "type": "text"
+     }
+    ],
+    "model": "claude-haiku-5-5",
+    "role": "assistant",
+    "stop_details": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "type": "message",
+    "usage": {
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+     },
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "inference_geo": "global",
+     "input_tokens": 6855,
+     "output_tokens": 202,
+     "output_tokens_details": {
+      "thinking_tokens": 101
+     },
+     "server_tool_use": null,
+     "service_tier": "standard",
+     "speed": "standard"
+    },
+    "diagnostics": null
+   },
+   "seconds": {
+    "first_event": 0.84,
+    "first_word": 1.26,
+    "total": 1.59
+   }
+  },
+  {
+   "run": 2,
+   "reply": {
+    "id": "msg_011ChckoQFUJiLmjN2QDzCeM",
+    "container": null,
+    "content": [
+     {
+      "signature": "CAQS9gYKEAgUGAI4AUIIdGhpbmtpbmcSDPD+I0ljAI5nOw6fZBoMU+K7HoUK3NP9qMhXIjA+ro68Hz4cEGD9JsIFyW3axvbqfBUj4v9aXmoKiVWD1WHqRMmPzYAmwsv9O/79wIoqkwa1xiaLPIht6+IIKJ4r/YW5Q3sMtRi3b+GMJiM/IoujOZXLOG+lm4X8M33JPN7WJrIvRY0fMZzGAA2t7CajCXk3T9MmAbps9aZteKdprcoCk2t1e/3EYv7wZPFQ5UcANJFhp8WjFL8OCowNlrQIuolnOhrZkkFqIw4SBD3O5932pvdrLUzKzGnCTRG24VxbV05sR0eWowHfRzuhrm1NW4gaYj2XOQDIsPspoOlADqIWBklX0C03UaYHyupFmGpFL5BAeGoT6AVX+5H62GLKZDjoF425jbV3srqkPS7FylpdVfwQ6bgcr1VGoLk11Nxr5M5UQeRAOoRTEjJNmALjyw7W/1Sv/HLV+WRxO5Z/nd7Tg91dCTawDjI3MHE2wrCqczxHzp1hcBUdFfp7MsM3bXqYE8eFgMYd5sJgSFt9ZaAWDWS7phYff+g/3zZ+sGgzWl3wf6dIveSLM0AyFRwov7CKATShMfP+kBVns42F8Me5UYa6TjqiK2GwAeKMcKfsqwhAsql+M65TB2pYbNNrN3TQEoMyLstKbjKLaCbf3uE5yZjMeiZg8/9bBRTVzz6tJP1D/duCSVotHH2GOoCchJPI9HlyJieIJMgzr4gONBlpwElqHcsgLGYqBWlOfcg2DhtActj+jg0yXCZkb5HXyGAgsdU6V1O3W74MOblUsrTbNupnWUgWDhILw5nsO53pVWeblZjY4IqxaU2ysePieL4FZqPoA/HdWk/0GakJHZfd31v3TEYS7zOLGp7cpgyNO1pH/3QWDKvlO/AmMMd2dlzyzWuhpDhUrkqbyMA/yFmfi8PrZTFcovvLiMqyGd3CavnyfEATLmTccjqc7iPrF6jVew9MGBBBJOd4NQbEQCBrvU0bENcrpEIikhkwNv67/WALh8M3MM0T1gURoeg3Le+NsbvIIyWEA0PxpFV5kicb22/52RP/c8ZbrnKijIkUiZyjhWkV6DpzfX4uikXez5OoppFUWkLpylSzAEkWN887n3pAVKuFBXkd+K32wSbfpDQN7eub1dw5RAdhCqzCmU4xNPUWGAE=",
+      "thinking": "",
+      "type": "thinking"
+     },
+     {
+      "citations": null,
+      "text": "Sorry, we don't deliver to Switzerland at the moment. We ship to the United Kingdom, Ireland and EU countries. If you have a delivery address in one of those, I'm happy to help you choose a lamp.",
+      "type": "text"
+     }
+    ],
+    "model": "claude-haiku-5-5",
+    "role": "assistant",
+    "stop_details": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "type": "message",
+    "usage": {
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+     },
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "inference_geo": "global",
+     "input_tokens": 6855,
+     "output_tokens": 189,
+     "output_tokens_details": {
+      "thinking_tokens": 115
+     },
+     "server_tool_use": null,
+     "service_tier": "standard",
+     "speed": "standard"
+    },
+    "diagnostics": null
+   },
+   "seconds": {
+    "first_event": 0.58,
+    "first_word": 1.09,
+    "total": 1.29
+   }
+  },
+  {
+   "run": 3,
+   "reply": {
+    "id": "msg_011ChckoVitRJjpnchXXcxBV",
+    "container": null,
+    "content": [
+     {
+      "signature": "CAQSowYKEAgUGAI4AUIIdGhpbmtpbmcSDLMAFdJGdlgw0KcfZBoMg8q9DXIdy3/k0ARJIjDxiyiFAi/rURWf5eBGtOOdOdhciq10/Rrt5lRb23+1TnzqItOpidwnHuX9yT+6oQ8qwAUkiF9Y74nDR0ercXL4lOW52myzA3EUrq5+XSGkB7DdX0lMnu9L0z61vjTVu+sNkCKfWXEVOYnH4ltClpvJjELByLBnwbhkkv93fgnmdKRMU9JlzuXmEI98P+B9wigSwI5/uXYKAn2LdsO5dmIhDB8bdAtxyTXayCxk/+hypCI+IwyFgZV4n46tV70FZoKnr/seiVYe/tZJCoEPXJqq3tx94eR/bNvrKO7RO/+GreQ3QPfP3TBOY5JZDaQVI+ClZwcPW2NavQnFMRznoPQuUNKdjcijirVs9EDVYCqf1tSM+5y/GT8J3CtEfDZxVX+JyhizyMo3TTnXHQzblFw91kuA2fbO4i1RouB+3humLxmtqgLRoeoomUhqQEOH/ZMcD4uqWti9K0FJ2G12MWUafnGhkpRsczRp/udrLI4OGhhGXd+L3i58XJ8XYIQyuJMZw3qFxTx87tapwHJs6r/0pAGTmCZ9B4+CjXqs+AeJ1i/AA3KfbilHZwReh5V2pnBoxYMVgQJxi6aVt3McFeVWcRnpdevfmXmWRqXpKBJ2y9mdW5cQUZ+KIPvnI9YcaKfOUiKjwLJdsRgOgx1sl4u78u46dNbkY2BQkeLFx0oje4MJ9AgNUYT5kSA5zxJkixdASsaoXqeSZLswo9tGBVDNcOsmWbdsY0l0e7B9JVRzPrZ5Babc0xgY62XDPKKjsHCpU5/r31JM33H+EGF5T00Ynj5tWwu3a868XLDw6NZPZ/7KnINUtJSR1Bq0Mopq6ktbAtM9HHjeznf8Zc/IzKAZNqpqIQu1vA85LTLVfeYXXKL23883BLeb4L+tYufAegsiZ5W9YBdDq3GPkG5NGiuLdH/W9UfIT6wTix1Y8NuoduG3V1eOe+LtS1U5wpmRv/DbyCL9BJh1qWT3JESSiqULv8ytdBy2lc4VLglG2wmhl0/QKRgB",
+      "thinking": "",
+      "type": "thinking"
+     },
+     {
+      "citations": null,
+      "text": "Sorry, we don't deliver to Switzerland at the moment. We ship only to addresses in the United Kingdom, Ireland and the countries of the European Union.\n\nIf you're in one of those areas, I'm happy to help you choose a lamp.",
+      "type": "text"
+     }
+    ],
+    "model": "claude-haiku-5-5",
+    "role": "assistant",
+    "stop_details": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "type": "message",
+    "usage": {
+     "cache_creation": {
+      "ephemeral_1h_input_tokens": 0,
+      "ephemeral_5m_input_tokens": 0
+     },
+     "cache_creation_input_tokens": 0,
+     "cache_read_input_tokens": 0,
+     "inference_geo": "global",
+     "input_tokens": 6855,
+     "output_tokens": 161,
+     "output_tokens_details": {
+      "thinking_tokens": 80
+     },
+     "server_tool_use": null,
+     "service_tier": "standard",
+     "speed": "standard"
+    },
+    "diagnostics": null
+   },
+   "seconds": {
+    "first_event": 0.53,
+    "first_word": 0.89,
+    "total": 1.15
+   }
+  }
+ ]
+}
