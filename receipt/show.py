@@ -60,7 +60,7 @@ def show_reply():
                 print(f"    {line}")
         elif b["type"] == "thinking":
             shown = b.get("thinking") or ""
-            print(f"  block {i + 1}: thinking ({'empty: the API does not show it' if not shown.strip() else shown[:80]})")
+            print(f"  block {i + 1}: thinking ({'empty: by default this model does not return its thinking text' if not shown.strip() else shown[:80]})")
         else:
             print(f"  block {i + 1}: {b['type']}")
     print(f"stop_reason: {r['stop_reason']}")
